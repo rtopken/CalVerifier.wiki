@@ -1,4 +1,5 @@
 Welcome to the CalVerifier wiki!
+This tool is still under construction - but will be finished soon so please check back.
 
 CalVerifier is written to use EWS to connect to mailboxes and get to the Calendar folder in those mailboxes.  
 You can use the tool to connect directly to a mailbox, or you can create a text file with a list of SMTP addresses that the tool will connect to and check. It can do this using Exchange Impersonation. To see how to set this up please check out the following:
