@@ -11,6 +11,6 @@ https://msdn.microsoft.com/en-us/library/office/dn722376(v=exchg.150).aspx
 `CalVerifier [-L <filename>] [-M] [-V] [-?]`  
   
 `-L   [List mode. Requires a file with SMTP addresses of mailboxes to check - one SMTP address per line.]`  
-`-M   [Move mode. Will move problem items out to a folder called CalVerifier.]`  
+`-M   [Move mode. Will move problem items out of the Calendar to a folder called CalVerifier in the Mailbox.]`  
 `-V   [Verbose. Will output tracing information.]`  
 `-?   [Shows this usage information.]`  
