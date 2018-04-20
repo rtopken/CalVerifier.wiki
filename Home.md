@@ -14,4 +14,7 @@ https://msdn.microsoft.com/en-us/library/office/dn722376(v=exchg.150).aspx
 `-V   [Verbose. Will output tracing information.]`  
 `-?   [Shows this usage information.]`  
 
-
+Privacy Note:  
+The data files produced by CalVerifier can contain PII such as e-mail addresses.  
+Please remove these files from your system after analysis and/or supplying them to support for analysis.  
+For more information on Microsoft's privacy standards and practices, please go to https://www.microsoft.com/en-us/trustcenter/Privacy
