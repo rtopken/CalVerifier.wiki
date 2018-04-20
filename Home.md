@@ -14,4 +14,4 @@ https://msdn.microsoft.com/en-us/library/office/dn722376(v=exchg.150).aspx
 `-V   [Verbose. Will output tracing information.]`  
 `-?   [Shows this usage information.]`  
 
-If you run the utility with no switches, you can enter your credentials and it will run against your Calendar.
+
