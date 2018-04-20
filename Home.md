@@ -6,6 +6,8 @@ You can use the tool to connect directly to your mailbox (default), or you can c
 How to: Configure impersonation:  
 https://msdn.microsoft.com/en-us/library/office/dn722376(v=exchg.150).aspx
 
+After connecting to the Calendar it checks each item in the calendar for known problems and reports those problem items in a log file located in the same directory as the executable file.
+
 `Usage:`  
 `CalVerifier [-L <filename>] [-M] [-V] [-?]`  
   
