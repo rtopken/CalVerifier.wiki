@@ -1,4 +1,4 @@
-In order to use the tool - you might have to register it in AAD. Use this article to help:
+In order to use the tool - you may have to register it in AAD. Use this article to help:
 
 [https://docs.microsoft.com/en-us/azure/active-directory/develop/howto-create-service-principal-portal](https://docs.microsoft.com/en-us/azure/active-directory/develop/howto-create-service-principal-portal)
 
