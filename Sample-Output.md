@@ -1,8 +1,11 @@
 Here is an example of what you will see in the command window when running CalVerifier:
 
-> `===========` 
-> `CalVerifier`
-> `===========`
+`===========`
+ 
+`CalVerifier`
+
+`===========`
+
 `Checks Calendars for potential problem items and reports them.`
 
 `Press <ENTER> to enter credentials for the Mailbox.`
