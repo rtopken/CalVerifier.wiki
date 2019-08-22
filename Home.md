@@ -16,8 +16,8 @@ After connecting to the Calendar it checks each item in the calendar for known p
 `-V   [Verbose. Will output tracing information.]`  
 `-?   [Shows this usage information.]`  
 
-`Privacy Note:`
-`The data files produced by CalVerifier can contain PII such as e-mail addresses.`
-`Please remove these files from your system after analysis and/or supplying them to support for analysis.`
+`Privacy Note:`  
+`The data files produced by CalVerifier can contain PII such as e-mail addresses.`  
+`Please remove these files from your system after analysis and/or supplying them to support for analysis.`  
 `For more information on Microsoft's privacy standards and practices, please go to https://www.microsoft.com/en-us/trustcenter/Privacy`
 
